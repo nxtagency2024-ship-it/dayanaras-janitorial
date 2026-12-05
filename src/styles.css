@@ -131,3 +131,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 }
 .logo{height:52px;width:auto;display:block}
 @media(max-width:899px){.logo{height:42px}}
+/* Header: taller bar, bigger logo, dark fade behind the text */
+.site-header .bar{height:84px}
+.menu{top:84px}
+.logo{height:64px;width:auto;display:block}
+@media(max-width:899px){.logo{height:52px}}
+.site-header:not(.solid){background:linear-gradient(rgba(0,8,43,.75),rgba(0,8,43,0))}
