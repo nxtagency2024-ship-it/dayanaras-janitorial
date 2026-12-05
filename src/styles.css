@@ -191,3 +191,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .site-header .logo-black{display:none}
 .site-header.solid .logo-white{display:none}
 .site-header.solid .logo-black{display:block}
+.logo{height:100px;width:auto}
+@media(max-width:899px){.logo{height:80px}}
+.site-header .bar{height:120px}
+@media(max-width:899px){.site-header .bar{height:100px}}
+.menu{top:120px}
+@media(max-width:899px){.menu{top:100px}}
