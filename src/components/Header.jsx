@@ -25,16 +25,16 @@ export default function Header({ onQuote }) {
       <div className="bar">
         <a className="brand" href="#home" aria-label="Dayanara's Janitorial Service home">
   <img
-    src={`${import.meta.env.BASE_URL}logos/white-logo.jpg`}
-    alt="Dayanara's Janitorial Service"
-    className="logo logo-white"
-  />
-  <img
-    src={`${import.meta.env.BASE_URL}logos/black-logo.jpg`}
-    alt=""
-    aria-hidden="true"
-    className="logo logo-black"
-  />
+  src={`${import.meta.env.BASE_URL}logos/white-logo.png`}
+  alt="Dayanara's Janitorial Service"
+  className="logo logo-white"
+/>
+<img
+  src={`${import.meta.env.BASE_URL}logos/black-logo.png`}
+  alt=""
+  aria-hidden="true"
+  className="logo logo-black"
+/>
 </a>
         <button
           className="menu-btn"
