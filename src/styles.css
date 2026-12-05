@@ -137,3 +137,5 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 .logo{height:64px;width:auto;display:block}
 @media(max-width:899px){.logo{height:52px}}
 .site-header:not(.solid){background:linear-gradient(rgba(0,8,43,.75),rgba(0,8,43,0))}
+.hero-content,.site-header{position:relative;z-index:5}
+.site-header{position:fixed}
