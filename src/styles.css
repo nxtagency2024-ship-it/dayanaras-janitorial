@@ -187,3 +187,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+/* Logo swap: white logo on the hero, black logo once the header turns white */
+.site-header .logo-black{display:none}
+.site-header.solid .logo-white{display:none}
+.site-header.solid .logo-black{display:block}
