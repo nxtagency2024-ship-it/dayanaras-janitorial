@@ -22,7 +22,7 @@ export default function Hero({ onQuote }) {
         aria-hidden="true"
         onError={(e) => (e.currentTarget.style.display = "none")}
       >
-        <source src="/videos/hero.mp4" type="video/mp4" />
+        <source src={`${import.meta.env.BASE_URL}videos/hero.mp4`} type="video/mp4" />
       </video>
       <div className="shade" aria-hidden="true" />
       <div className="hero-content">
