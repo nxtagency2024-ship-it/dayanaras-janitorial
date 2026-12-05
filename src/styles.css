@@ -129,3 +129,5 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+.logo{height:52px;width:auto;display:block}
+@media(max-width:899px){.logo{height:42px}}
