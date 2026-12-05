@@ -24,7 +24,7 @@ export default function Header({ onQuote }) {
     <header className={`site-header ${scrolled ? "solid" : ""}`}>
       <div className="bar">
         <a className="brand" href="#home" aria-label="Dayanara's Janitorial Service home">
-  <img src={`${import.meta.env.BASE_URL}logos/logo.png`} alt="Dayanara's Janitorial Service" className="logo" />
+  <img src={`${import.meta.env.BASE_URL}favicon.png`} alt="Dayanara's Janitorial Service" className="logo" />
 </a>
         <button
           className="menu-btn"
