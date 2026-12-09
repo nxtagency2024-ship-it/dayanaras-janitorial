@@ -15,7 +15,7 @@ export default function Contact({ onQuote }) {
           <dl>
             <div><dt>Business</dt><dd>{BUSINESS.name}</dd></div>
             <div><dt>Email</dt><dd><a href={`mailto:${BUSINESS.email}`}>{BUSINESS.email}</a></dd></div>
-            <div><dt>Phone</dt><dd><a href={`tel:${BUSINESS.phoneTel}`}>{BUSINESS.phoneDisplay}</a> <span className="ph-tag">PLACEHOLDER</span></dd></div>
+           <div><dt>Phone</dt><dd><a href={`tel:${BUSINESS.phoneTel}`}>{BUSINESS.phoneDisplay}</a></dd></div>
             <div><dt>Facebook</dt><dd>{BUSINESS.facebookUrl ? <a href={BUSINESS.facebookUrl} target="_blank" rel="noopener noreferrer">Facebook page</a> : <span>Link coming soon</span>}</dd></div>
             <div><dt>Hours</dt><dd>Available 24/7</dd></div>
           </dl>
