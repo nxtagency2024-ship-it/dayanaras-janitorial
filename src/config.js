@@ -2,15 +2,13 @@
 export const BUSINESS = {
   name: "Dayanara's Janitorial Service",
   email: "dayanarasjann@gmail.com",
-  phoneDisplay: "(650) 679-1160", 
-  phoneTel: "+16505791160",       
-  facebookUrl: "https://www.facebook.com/profile.php?id=61596370108064",                
+  phoneDisplay: "(650) 679-1160",
+  phoneTel: "+16505791160",
+  facebookUrl: "https://www.facebook.com/profile.php?id=61596370108064",
 };
 
-// Form destination. Override with VITE_FORM_ENDPOINT in .env.local or your host's env settings.
-export const FORM_ENDPOINT =
-  import.meta.env.VITE_FORM_ENDPOINT ||
-  `https://formsubmit.co/ajax/${BUSINESS.email}`;
+// webforms.to endpoint for quote requests
+export const FORM_ENDPOINT = "https://send.webforms.to/wft_reqs9d8hts4rmxcphfyq";
 
 export const SERVICES = {
   commercial: [
