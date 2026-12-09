@@ -66,22 +66,20 @@ export default function QuoteModal({ open, onClose }) {
     }
     setSending(true);
     try {
+      const body = new URLSearchParams({
+        ...values,
+        _subject: "New free quote request - Dayanara's Janitorial",
+      });
       const r = await fetch(FORM_ENDPOINT, {
         method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
-          ...values,
-          _subject: "New free quote request - Dayanara's Janitorial",
-          _captcha: "false",
-          _template: "table",
-        }),
+        body,
+        headers: { Accept: "application/json" },
       });
-      const j = await r.json().catch(() => ({}));
-      if (!r.ok || (j.success !== undefined && String(j.success) !== "true")) throw new Error("send failed");
+      if (!r.ok) throw new Error("send failed");
       setStatus({ kind: "ok", text: "Thank you! Your quote request was sent. We will contact you soon." });
       setValues(EMPTY);
     } catch {
-      setStatus({ kind: "bad", text: "We couldn't send your request. Please try again, or email dayanarasjan891@gmail.com directly." });
+      setStatus({ kind: "bad", text: "We couldn't send your request. Please try again, or email dayanarasjann@gmail.com directly." });
     } finally {
       setSending(false);
     }
