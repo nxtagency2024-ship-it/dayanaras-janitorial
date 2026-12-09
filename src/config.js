@@ -1,7 +1,7 @@
 // Edit business details here. Every component reads from this file.
 export const BUSINESS = {
   name: "Dayanara's Janitorial Service",
-  email: "dayanarasjan891@gmail.com",
+  email: "dayanarasjann@gmail.com",
   phoneDisplay: "(650) 679-1160", 
   phoneTel: "+16505791160",       
   facebookUrl: "https://www.facebook.com/profile.php?id=61596370108064",                
