@@ -14,7 +14,7 @@ export default function Hero({ onQuote }) {
         <p className="eyebrow light">Bay Area Residential &amp; Commercial Cleaning</p>
         <h1>Professional Cleaning Services You Can Trust.</h1>
         <p className="sub">Creating cleaner, healthier, and more welcoming spaces throughout the Bay Area. Professional residential and commercial cleaning services tailored to your needs.</p>
-        <p className="trust">Serving Residential &amp; Commercial Properties Across the Bay Area. Se habla español.</p>
+        <p className="trust">Se habla español.</p>
         <div className="ctas">
           <button className="btn light" onClick={onQuote}>Get a Free Quote</button>
           <a className="btn ghost" href="#services">Explore Our Services</a>
