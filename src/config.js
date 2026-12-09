@@ -2,9 +2,9 @@
 export const BUSINESS = {
   name: "Dayanara's Janitorial Service",
   email: "dayanarasjan891@gmail.com",
-  phoneDisplay: "(555) 000-0000", // PLACEHOLDER: replace with real number
-  phoneTel: "+15550000000",       // PLACEHOLDER: replace with real number
-  facebookUrl: "",                // PLACEHOLDER: add Facebook URL when provided
+  phoneDisplay: "(650) 679-1160", 
+  phoneTel: "+16505791160",       
+  facebookUrl: "https://www.facebook.com/profile.php?id=61596370108064",                
 };
 
 // Form destination. Override with VITE_FORM_ENDPOINT in .env.local or your host's env settings.
